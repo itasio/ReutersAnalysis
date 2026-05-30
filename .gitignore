@@ -1,0 +1,6 @@
+out
+target
+.idea
+.bsp
+/src/main/scala/META-INF/MANIFEST.MF
+/coverage-error.log
